@@ -10,13 +10,13 @@ svg{display:block;max-width:100%}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:.4rem}
 .wrap{container-type:inline-size;max-width:80rem;height:100%;margin-inline:auto;display:flex;flex-direction:column}
-main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;padding-block:clamp(.75rem,3vh,2rem)}
+main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly;padding-block:clamp(.75rem,3vh,2rem)}
 
 
-h1{white-space:nowrap;font:500 min(14.15cqw,25vh)/.92 var(--display);letter-spacing:-.015em;margin:0 0 clamp(1.25rem,6vh,4.5rem);font-variant-ligatures:none}
+h1{white-space:nowrap;font:500 min(14.15cqw,25vh)/.92 var(--display);letter-spacing:-.015em;margin:0;font-variant-ligatures:none}
 h1 span{color:var(--clay)}
 
-.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap);flex:1 1 auto;min-height:0;max-height:46vh}
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap)}
 .t{border-radius:2rem;position:relative;overflow:hidden}
 .contact{grid-column:span 8;background:var(--blue);color:var(--bg);padding:clamp(1.1rem,min(4vw,4.5vh),3rem);min-height:min(16rem,29vh);display:flex;align-items:center}
 .contact p{font:500 clamp(1.45rem,min(4.4vw,5.6vh),3.6rem)/1.1 var(--display);letter-spacing:-.015em;text-wrap:balance}
@@ -40,7 +40,7 @@ footer{display:flex;justify-content:space-between;gap:.25rem 1.5rem;flex-wrap:wr
 @media(max-width:60rem){
   .contact,.mark{grid-column:1/-1}
   .contact,.mark{min-height:0;flex:1}
-  .bento{grid-template-rows:1.4fr 1fr;max-height:60vh}
+  .bento{grid-template-rows:1fr auto;flex:0 1 auto;max-height:55vh}
   .mark{min-height:min(8rem,15vh)}
   .contact,.mark{container-type:inline-size;padding:clamp(1.1rem,min(3vw,4vh),2.2rem)}
   .contact p,.mark span{font:500 min(12.5cqw,5.4vh,3.4rem)/1.1 var(--display)}
