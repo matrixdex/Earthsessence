@@ -9,21 +9,21 @@ body{margin:0;height:100%;height:100dvh;background:var(--bg);color:var(--ink);fo
 svg{display:block;max-width:100%}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:.4rem}
-.wrap{max-width:80rem;height:100%;margin-inline:auto;display:flex;flex-direction:column}
+.wrap{container-type:inline-size;max-width:80rem;height:100%;margin-inline:auto;display:flex;flex-direction:column}
 main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;padding-block:clamp(.75rem,3vh,2rem)}
 
 
-h1{font:500 clamp(2.4rem,min(11.4vw,19.5vh),11rem)/.92 var(--display);letter-spacing:-.015em;margin:0 0 clamp(1rem,4.2vh,2.8rem);font-variant-ligatures:none}
+h1{white-space:nowrap;font:500 min(14.15cqw,25vh)/.92 var(--display);letter-spacing:-.015em;margin:0 0 clamp(1rem,4.2vh,2.8rem);font-variant-ligatures:none}
 h1 span{color:var(--clay)}
 
 .bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap)}
 .t{border-radius:2rem;position:relative;overflow:hidden}
-.contact{grid-column:span 8;background:var(--blue);color:var(--bg);padding:clamp(1.1rem,min(4vw,4.5vh),3rem);min-height:min(19rem,36vh);display:flex;align-items:center}
+.contact{grid-column:span 8;background:var(--blue);color:var(--bg);padding:clamp(1.1rem,min(4vw,4.5vh),3rem);min-height:min(16rem,29vh);display:flex;align-items:center}
 .contact p{font:500 clamp(1.45rem,min(4.4vw,5.6vh),3.6rem)/1.1 var(--display);letter-spacing:-.015em;text-wrap:balance}
 .tel{color:var(--amber);white-space:nowrap;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.2em;transition:color .25s}
 .tel:active{opacity:.6}
 @media(hover:hover){.tel:hover{color:var(--bg)}}
-.mark{container-type:inline-size;grid-column:span 4;background:var(--amber);display:flex;align-items:center;justify-content:flex-start;text-align:left;padding:clamp(1.1rem,min(3vw,4vh),2.2rem);min-height:min(19rem,36vh)}
+.mark{container-type:inline-size;grid-column:span 4;background:var(--amber);display:flex;align-items:center;justify-content:flex-start;text-align:left;padding:clamp(1.1rem,min(3vw,4vh),2.2rem);min-height:min(16rem,29vh)}
 .mark span{white-space:nowrap;font:500 min(12.5cqw,5.4vh,3.4rem)/1 var(--display);letter-spacing:-.015em}
 
 footer{display:flex;justify-content:space-between;gap:.25rem 1.5rem;flex-wrap:wrap;padding-block:.5rem clamp(.75rem,2.5vh,1.5rem);flex:none;color:var(--mute);font-size:.9rem}
