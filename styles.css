@@ -13,16 +13,18 @@ a{color:inherit}
 main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;padding-block:clamp(.75rem,3vh,2rem)}
 
 
-h1{font:500 clamp(2.1rem,min(8.2vw,12.5vh),7.6rem)/.98 var(--display);letter-spacing:-.015em;margin:0 0 clamp(1rem,4.2vh,2.8rem);font-variant-ligatures:none}
+h1{font:500 clamp(2.4rem,min(11.4vw,17vh),9.6rem)/.92 var(--display);letter-spacing:-.015em;margin:0 0 clamp(1rem,4.2vh,2.8rem);font-variant-ligatures:none}
 h1 span{color:var(--clay)}
 
 .bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap)}
 .t{border-radius:2rem;position:relative;overflow:hidden}
-.contact{grid-column:1/-1;background:var(--blue);color:var(--bg);padding:clamp(1.1rem,min(4vw,4.5vh),3rem);min-height:min(19rem,36vh);display:flex;align-items:flex-end}
+.contact{grid-column:span 8;background:var(--blue);color:var(--bg);padding:clamp(1.1rem,min(4vw,4.5vh),3rem);min-height:min(19rem,36vh);display:flex;align-items:flex-end}
 .contact p{font:500 clamp(1.45rem,min(4.4vw,5.6vh),3.6rem)/1.1 var(--display);letter-spacing:-.015em;text-wrap:balance}
 .tel{color:var(--amber);white-space:nowrap;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.2em;transition:color .25s}
 .tel:active{opacity:.6}
 @media(hover:hover){.tel:hover{color:var(--bg)}}
+.mark{grid-column:span 4;background:var(--amber);display:flex;align-items:center;justify-content:flex-start;text-align:left;padding:clamp(1.1rem,min(3vw,4vh),2.2rem);min-height:min(19rem,36vh)}
+.mark span{font:500 clamp(1.6rem,min(4vw,5.2vh),3.4rem)/1 var(--display);letter-spacing:-.015em}
 
 footer{display:flex;justify-content:space-between;gap:.25rem 1.5rem;flex-wrap:wrap;padding-block:.5rem clamp(.75rem,2.5vh,1.5rem);flex:none;color:var(--mute);font-size:.9rem}
 
@@ -30,12 +32,15 @@ footer{display:flex;justify-content:space-between;gap:.25rem 1.5rem;flex-wrap:wr
 @media(prefers-reduced-motion:no-preference){
   h1{animation:up .8s var(--ease) both}
   .t{animation:pop .9s var(--spring) both}
-  .contact{animation-delay:.12s}
+  .contact{animation-delay:.12s}.mark{animation-delay:.24s}
 }
 @keyframes up{from{opacity:0;transform:translateY(18px)}}
 @keyframes pop{from{opacity:0;transform:translateY(1.5rem) scale(.97)}}
 
 @media(max-width:60rem){
-  .contact{min-height:0}
+  .contact,.mark{grid-column:1/-1}
+  .contact,.mark{min-height:0;flex:1}
+  .bento{grid-template-rows:1fr auto;flex:0 1 auto;max-height:55vh}
+  .mark{min-height:min(8rem,15vh)}
 }
 @media(max-width:30rem){footer{font-size:.8rem}}
