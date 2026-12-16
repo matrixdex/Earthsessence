@@ -23,8 +23,8 @@ h1 span{color:var(--clay)}
 .tel{color:var(--amber);white-space:nowrap;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.2em;transition:color .25s}
 .tel:active{opacity:.6}
 @media(hover:hover){.tel:hover{color:var(--bg)}}
-.mark{grid-column:span 4;background:var(--amber);display:flex;align-items:center;justify-content:flex-start;text-align:left;padding:clamp(1.1rem,min(3vw,4vh),2.2rem);min-height:min(19rem,36vh)}
-.mark span{font:500 clamp(1.6rem,min(4vw,5.2vh),3.4rem)/1 var(--display);letter-spacing:-.015em}
+.mark{container-type:inline-size;grid-column:span 4;background:var(--amber);display:flex;align-items:center;justify-content:flex-start;text-align:left;padding:clamp(1.1rem,min(3vw,4vh),2.2rem);min-height:min(19rem,36vh)}
+.mark span{white-space:nowrap;font:500 min(12.5cqw,5.4vh,3.4rem)/1 var(--display);letter-spacing:-.015em}
 
 footer{display:flex;justify-content:space-between;gap:.25rem 1.5rem;flex-wrap:wrap;padding-block:.5rem clamp(.75rem,2.5vh,1.5rem);flex:none;color:var(--mute);font-size:.9rem}
 
