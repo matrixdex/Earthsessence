@@ -46,3 +46,11 @@ footer{display:flex;justify-content:space-between;gap:.25rem 1.5rem;flex-wrap:wr
   .contact p,.mark span{font:500 min(12.5cqw,5.4vh,3.4rem)/1.1 var(--display)}
 }
 @media(max-width:30rem){footer{font-size:.8rem}}
+
+/* bees that follow the cursor (script.js) */
+.bee{position:fixed;left:0;top:0;width:34px;height:23px;z-index:50;pointer-events:none;opacity:0;transition:opacity .4s;will-change:transform}
+.bee.on{opacity:1}
+.bee svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 2px 2px rgba(10,33,62,.22))}
+.bee .w{fill:rgba(255,254,235,.85);stroke:#0A213E;stroke-width:.9;transform-box:fill-box;transform-origin:50% 100%;animation:flap .1s ease-in-out infinite alternate}
+.bee .w2{animation-delay:-.04s}
+@keyframes flap{from{transform:scaleY(1)}to{transform:scaleY(.28)}}
