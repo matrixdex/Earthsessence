@@ -10,11 +10,8 @@ svg{display:block;max-width:100%}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:.4rem}
 .wrap{max-width:80rem;min-height:100svh;margin-inline:auto;display:flex;flex-direction:column}
-main{flex:1}
+main{flex:1;padding-top:clamp(1.5rem,5vw,4rem)}
 
-.top{padding-block:1.1rem}
-.logo{display:inline-block}
-.logo svg{width:clamp(4rem,9vw,7.8rem);height:clamp(4rem,9vw,7.8rem);color:var(--ink)}
 
 h1{font:500 clamp(3.1rem,11.4vw,9.6rem)/.9 var(--display);letter-spacing:-.015em;margin:clamp(1rem,3.5vw,2.75rem) 0 clamp(2rem,4vw,3.25rem);font-variant-ligatures:none}
 h1 span{color:var(--clay)}
@@ -26,9 +23,8 @@ h1 span{color:var(--clay)}
 .tel{color:var(--amber);white-space:nowrap;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.2em;transition:color .25s}
 .tel:active{opacity:.6}
 @media(hover:hover){.tel:hover{color:var(--bg)}}
-.mark{grid-column:span 4;background:var(--amber);display:grid;place-items:center;padding:clamp(1.4rem,3vw,2.2rem)}
-.mark svg{width:min(100%,15rem);height:auto;color:var(--ink);transition:transform 1s var(--ease)}
-@media(hover:hover){.mark:hover svg{transform:rotate(-6deg) scale(1.04)}}
+.mark{grid-column:span 4;background:var(--amber);display:flex;align-items:flex-end;padding:clamp(1.6rem,3vw,2.2rem);min-height:clamp(14rem,24vw,19rem)}
+.mark span{font:500 clamp(2.2rem,4vw,3.4rem)/1 var(--display);letter-spacing:-.015em}
 
 footer{display:flex;justify-content:space-between;gap:.25rem 1.5rem;flex-wrap:wrap;padding-block:clamp(2rem,5vw,3.5rem) 1.5rem;color:var(--mute);font-size:.9rem}
 
@@ -40,10 +36,9 @@ footer{display:flex;justify-content:space-between;gap:.25rem 1.5rem;flex-wrap:wr
 }
 @keyframes up{from{opacity:0;transform:translateY(18px)}}
 @keyframes pop{from{opacity:0;transform:translateY(1.5rem) scale(.97)}}
-@media(prefers-reduced-motion:reduce){.mark svg{transition:none}}
 
 @media(max-width:60rem){
   .contact,.mark{grid-column:1/-1}
-  .mark svg{width:12.5rem}
+  .mark{min-height:11rem}
 }
 @media(max-width:30rem){footer{flex-direction:column}}
