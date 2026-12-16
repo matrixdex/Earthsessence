@@ -42,5 +42,7 @@ footer{display:flex;justify-content:space-between;gap:.25rem 1.5rem;flex-wrap:wr
   .contact,.mark{min-height:0;flex:1}
   .bento{grid-template-rows:1fr auto;flex:0 1 auto;max-height:55vh}
   .mark{min-height:min(8rem,15vh)}
+  .contact,.mark{container-type:inline-size;padding:clamp(1.1rem,min(3vw,4vh),2.2rem)}
+  .contact p,.mark span{font:500 min(12.5cqw,5.4vh,3.4rem)/1.1 var(--display)}
 }
 @media(max-width:30rem){footer{font-size:.8rem}}
