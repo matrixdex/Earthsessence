@@ -56,15 +56,4 @@ footer{display:flex;justify-content:space-between;gap:.25rem 1.5rem;flex-wrap:wr
 .bee .w2{animation-delay:-.04s}
 @keyframes flap{from{transform:scaleY(1)}to{transform:scaleY(.28)}}
 
-/* round product photos scattered through the whitespace around the headline and the boxes */
 .hero{position:relative;margin:0 0 clamp(.75rem,4.5vh,3.25rem)}
-.bento{position:relative}
-.dot{position:absolute;z-index:0;width:var(--s);height:var(--s);border-radius:50%;object-fit:cover;pointer-events:none;mix-blend-mode:multiply}
-.d1{--s:min(10.4vh,8.1rem);left:5%;bottom:calc(100% + 1vh)}
-.d2{--s:min(8.8vh,6.25rem);right:10%;bottom:calc(100% + 1.6vh)}
-.d3{--s:min(10vh,6.9rem);left:39%;top:calc(100% + .9vh)}
-.d4{--s:min(10.6vh,7.5rem);right:16%;top:calc(100% + 1.8vh)}
-@media(max-height:30rem){.dot{display:none}}
-@media(max-width:60rem){
-  .d1{left:3%}.d2{right:6%}.d3{left:30%}.d4{right:8%}
-}
