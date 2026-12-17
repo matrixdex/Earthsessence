@@ -59,17 +59,11 @@ footer{display:flex;justify-content:space-between;gap:.25rem 1.5rem;flex-wrap:wr
 /* round product photos scattered through the whitespace around the headline and the boxes */
 .hero{position:relative;margin:0 0 clamp(.75rem,4.5vh,3.25rem)}
 .bento{position:relative}
-.dot{position:absolute;z-index:0;width:var(--s);height:var(--s);border-radius:50%;object-fit:cover;pointer-events:none;box-shadow:0 .5rem 1.2rem -.5rem rgba(10,33,62,.45);outline:3px solid var(--bg);outline-offset:-3px}
-.d1{--s:min(9.5vh,6.5rem);left:5%;bottom:calc(100% + 2.2vh)}
-.d2{--s:min(7vh,5rem);right:10%;bottom:calc(100% + 1.6vh)}
-.d3{--s:min(8vh,5.5rem);left:39%;top:calc(100% + .9vh)}
-.d4{--s:min(8.5vh,6rem);right:16%;top:calc(100% + 1.8vh)}
-@media(prefers-reduced-motion:no-preference){
-  .dot{animation:dot .9s var(--ease) both,bob 7s ease-in-out infinite alternate}
-  .d2{animation-delay:.1s,-2s}.d3{animation-delay:.2s,-4s}.d4{animation-delay:.3s,-1s}
-}
-@keyframes dot{from{opacity:0;scale:.6}}
-@keyframes bob{from{translate:0 -4px}to{translate:0 5px}}
+.dot{position:absolute;z-index:0;width:var(--s);height:var(--s);border-radius:50%;object-fit:cover;pointer-events:none;mix-blend-mode:multiply}
+.d1{--s:min(10.4vh,8.1rem);left:5%;bottom:calc(100% + 1vh)}
+.d2{--s:min(8.8vh,6.25rem);right:10%;bottom:calc(100% + 1.6vh)}
+.d3{--s:min(10vh,6.9rem);left:39%;top:calc(100% + .9vh)}
+.d4{--s:min(10.6vh,7.5rem);right:16%;top:calc(100% + 1.8vh)}
 @media(max-height:30rem){.dot{display:none}}
 @media(max-width:60rem){
   .d1{left:3%}.d2{right:6%}.d3{left:30%}.d4{right:8%}
