@@ -9,7 +9,7 @@ body{margin:0;height:100%;height:100dvh;background:var(--bg);color:var(--ink);fo
 svg{display:block;max-width:100%}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:.4rem}
-.wrap{container-type:inline-size;max-width:80rem;height:100%;margin-inline:auto;display:flex;flex-direction:column}
+.wrap{position:relative;container-type:inline-size;max-width:80rem;height:100%;margin-inline:auto;display:flex;flex-direction:column}
 main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly;padding-block:clamp(.75rem,3vh,2rem)}
 
 
@@ -55,3 +55,19 @@ footer{display:flex;justify-content:space-between;gap:.25rem 1.5rem;flex-wrap:wr
 .bee .w{fill:rgba(255,254,235,.85);stroke:#0A213E;stroke-width:.9;transform-box:fill-box;transform-origin:50% 100%;animation:flap .1s ease-in-out infinite alternate}
 .bee .w2{animation-delay:-.04s}
 @keyframes flap{from{transform:scaleY(1)}to{transform:scaleY(.28)}}
+
+/* product photos placed in the margins around the headline; tiles and text sit on top of them */
+.photos{position:absolute;inset:0;z-index:0;pointer-events:none}
+main,footer{position:relative;z-index:1}
+.ph{position:absolute;width:auto;height:min(15.5vh,11rem);aspect-ratio:3/2;object-fit:cover;border-radius:clamp(1rem,2.2vw,1.75rem);box-shadow:0 .9rem 2rem -1rem rgba(10,33,62,.5);rotate:var(--r)}
+.p1{left:0;top:1.6vh;--r:-4deg}
+.p2{right:0;top:2.4vh;--r:3deg}
+.p3{left:3%;bottom:clamp(2.6rem,7vh,4rem);--r:3deg}
+.p4{right:3%;bottom:clamp(2.2rem,6.5vh,3.6rem);--r:-3deg}
+@media(max-width:60rem){.ph{height:min(12vh,7.5rem)}}
+@media(max-height:32rem){.photos{display:none}}
+@media(prefers-reduced-motion:no-preference){
+  .ph{animation:photo 1s var(--ease) both}
+  .p2{animation-delay:.1s}.p3{animation-delay:.2s}.p4{animation-delay:.3s}
+}
+@keyframes photo{from{opacity:0;transform:translateY(14px)}}
