@@ -13,8 +13,7 @@ a{color:inherit}
 main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly;padding-block:clamp(.75rem,3vh,2rem)}
 
 
-h1{white-space:nowrap;font:500 min(14.15cqw,25vh)/.92 var(--display);letter-spacing:-.015em;margin:0 0 clamp(.75rem,4.5vh,3.25rem);font-variant-ligatures:none}
-h1 span{color:var(--clay)}
+h1{white-space:nowrap;font:500 min(9.95cqw,23vh)/.92 var(--display);letter-spacing:-.015em;margin:0 0 clamp(.75rem,4.5vh,3.25rem);font-variant-ligatures:none}
 
 .bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap)}
 .t{border-radius:2rem;position:relative;overflow:hidden}
@@ -56,21 +55,19 @@ footer{display:flex;justify-content:space-between;gap:.25rem 1.5rem;flex-wrap:wr
 .bee .w2{animation-delay:-.04s}
 @keyframes flap{from{transform:scaleY(1)}to{transform:scaleY(.28)}}
 
-/* four bright product photos in arch shapes sit behind the headline, anchored just above the boxes */
-.hero{position:relative;margin:0 0 clamp(.75rem,4.5vh,3.25rem)}
-.hero h1{position:relative;z-index:1;margin:0;text-shadow:0 0 .12em rgba(255,254,235,.85),0 0 .3em rgba(255,254,235,.6)}
-.photos{position:absolute;inset:0;z-index:0;pointer-events:none}
-.ph{position:absolute;bottom:calc(-1 * clamp(.6rem,5.5vh,3rem));width:23.2%;object-fit:cover;border-radius:999px 999px 1.25rem 1.25rem;opacity:.78;box-shadow:0 1rem 2rem -1.2rem rgba(10,33,62,.45)}
-.p1{left:0;height:max(150%,13vh)}
-.p2{left:25.6%;height:max(185%,17vh)}
-.p3{left:51.2%;height:max(165%,15vh)}
-.p4{left:76.8%;height:max(200%,19vh)}
-@media(max-height:32rem){.photos{display:none}}
+/* headline with round product photos set into the line like punctuation */
+.hero{margin:0 0 clamp(.75rem,4.5vh,3.25rem)}
+h1{display:flex;align-items:center;justify-content:center;gap:.14em;margin:0;white-space:nowrap}
+h1 .row{display:contents}
+h1 .s{color:var(--clay)}
+.dot{width:.86em;height:.86em;flex:none;border-radius:50%;object-fit:cover;box-shadow:0 .18em .4em -.18em rgba(10,33,62,.45);outline:.04em solid var(--bg);outline-offset:-.04em}
 @media(prefers-reduced-motion:no-preference){
-  .ph{animation:photo 1s var(--ease) both}
-  .p2{animation-delay:.1s}.p3{animation-delay:.2s}.p4{animation-delay:.3s}
+  .dot{animation:dot .9s var(--ease) both}
+  h1 .row:first-child .dot:last-child{animation-delay:.12s}h1 .row:last-child .dot{animation-delay:.24s}
 }
-@keyframes photo{from{opacity:0;transform:translateY(14px)}}
+@keyframes dot{from{opacity:0;transform:scale(.6)}}
+@media(max-height:26rem){.dot{display:none}}
 @media(max-width:60rem){
-  .p1{height:max(150%,15vh)}.p2{height:max(185%,19vh)}.p3{height:max(165%,17vh)}.p4{height:max(200%,21vh)}
+  h1{flex-direction:column;gap:.04em;font-size:min(15.3cqw,17vh)}
+  h1 .row{display:flex;align-items:center;justify-content:center;gap:.14em}
 }
